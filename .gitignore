@@ -1,0 +1,135 @@
+# Dependencies
+node_modules/
+*/node_modules/
+backend/node_modules/
+TalentForge/node_modules/
+ai-ml/__pycache__/
+ai-ml/**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+.env.local
+.env.production
+.env.development
+backend/.env
+TalentForge/.env
+ai-ml/.env
+**/config.py
+!**/config.py
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log.*
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-*
+
+# Build & Distribution
+dist/
+build/
+*.tgz
+*.zip
+*.tar.gz
+
+# Frontend (React Native / Expo)
+TalentForge/.expo/
+TalentForge/.expo-shared/
+TalentForge/dist/
+TalentForge/web-build/
+TalentForge/expo-env.d.ts
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Backend
+backend/uploads/
+backend/logs/
+backend/dist/
+backend/coverage/
+
+# Python / AI-ML
+ai-ml/venv/
+ai-ml/env/
+ai-ml/.venv/
+ai-ml/*.egg-info/
+ai-ml/dist/
+ai-ml/build/
+ai-ml/.pytest_cache/
+ai-ml/.coverage
+ai-ml/htmlcov/
+ai-ml/.mypy_cache/
+ai-ml/.ruff_cache/
+
+# Docker
+ai-ml/docker-compose.override.yml
+*.pid
+*.seed
+*.seed.*
+
+# Testing
+coverage/
+*.test.js.snap
+.nyc_output/
+
+# Temporary Files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Package Manager
+.pnp.*
+.yarn/
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets & Keys
+*.pem
+*.cer
+*.crt
+secrets/
+credentials/
+
+# Large Files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.iso
